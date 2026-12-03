@@ -71,6 +71,6 @@ Sử dụng vòng lặp sẽ phù hợp hơn với bài toán này.
 
 ## 3. Kết luận
 
-Qua bài này, em hiểu được khi viết đệ quy cần có điều kiện dừng và phải trả về kết quả bằng `return`. Nếu không, chương trình có thể bị lỗi hoặc chạy mãi.
+Khi viết đệ quy cần có điều kiện dừng và phải trả về kết quả bằng `return`. Nếu không, chương trình có thể bị lỗi hoặc chạy mãi.
 
 Ngoài ra, với bài toán cần nhiều lần lặp, sử dụng vòng lặp `while` sẽ phù hợp hơn vì không bị giới hạn số tầng đệ quy và tiết kiệm bộ nhớ.
